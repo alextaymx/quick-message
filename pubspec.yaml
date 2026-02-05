@@ -1,0 +1,37 @@
+name: whatsapp_quick_message
+description: A Flutter app to quickly send WhatsApp messages without saving contacts
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  
+  # Phone number handling
+  intl_phone_field: ^3.2.0
+  
+  # URL launching for WhatsApp
+  url_launcher: ^6.2.5
+  
+  # Share intent handling
+  receive_sharing_intent: ^1.5.3
+  
+  # Local storage
+  shared_preferences: ^2.2.2
+  
+  # State management
+  flutter_riverpod: ^2.4.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
